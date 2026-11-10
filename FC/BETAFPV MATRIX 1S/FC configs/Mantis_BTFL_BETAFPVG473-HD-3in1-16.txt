@@ -1,5 +1,6 @@
 defaults nosave
 
+# diff all
 
 # version
 # Betaflight / STM32G47X (G473) 2025.12.2 Jul 30 2026 / 19:03:24 (79065c96b) MSP API: 1.47
@@ -32,6 +33,41 @@ serial UART4 131073 115200 57600 0 115200
 # led
 led 0 7,15::AB:0
 led 1 8,15::AB:0
+led 2 8,14::CY:0
+led 3 8,13::CY:0
+led 4 9,13::CY:0
+led 5 10,13::CY:0
+led 6 11,13::CY:0
+led 7 12,13::CY:0
+led 8 13,13::CY:0
+led 9 14,13::CY:0
+led 10 15,12::CY:0
+led 11 15,11::CY:0
+led 12 15,10::CY:0
+led 13 15,9::CY:0
+led 14 15,8::CY:0
+led 15 14,7::CY:0
+led 16 14,6::CY:0
+led 17 15,5::CY:0
+led 18 15,4::CY:0
+led 19 15,3::CY:14
+led 20 15,2::CY:14
+led 21 15,1::CY:14
+led 22 14,0::CY:14
+led 23 13,0::C:0
+led 24 12,0::C:0
+led 25 11,0::C:0
+led 26 11,1::C:0
+led 27 10,1::C:0
+led 28 9,1::C:1
+led 29 8,1::C:1
+
+# color
+color 0 0,255,0
+color 1 122,255,255
+color 2 294,0,255
+color 12 270,0,3
+color 14 0,0,11
 
 # mode_color
 mode_color 6 0 11
@@ -40,19 +76,14 @@ mode_color 6 1 6
 # aux
 aux 0 0 1 1300 2100 0 0
 aux 1 1 2 900 1300 1 0
-aux 2 3 4 900 1300 1 0
-aux 3 3 0 1700 2100 1 0
-aux 4 6 7 900 1300 0 0
-aux 5 27 4 1700 2100 1 0
-aux 6 27 0 900 1300 1 0
-aux 7 11 4 900 1300 1 0
-aux 8 11 0 1700 2100 1 0
-aux 9 15 6 1700 2100 0 0
-aux 10 28 2 900 1700 0 0
-aux 11 35 4 1700 2100 1 0
-aux 12 35 0 1700 2100 1 0
-aux 13 39 3 1700 2100 1 0
-aux 14 49 7 1700 2100 0 0
+aux 2 3 0 1700 2100 1 0
+aux 3 27 4 1700 2100 1 0
+aux 4 11 0 1700 2100 1 0
+aux 5 15 6 1700 2100 0 0
+aux 6 28 2 900 1700 0 0
+aux 7 35 8 1700 2100 1 0
+aux 8 39 3 1700 2100 1 0
+aux 9 49 7 1700 2100 0 0
 
 # master
 set gyro_lpf1_static_hz = 0
@@ -80,7 +111,7 @@ set failsafe_switch_mode = STAGE2
 set failsafe_procedure = GPS-RESCUE
 set align_board_roll = 180
 set align_board_yaw = 180
-set bat_capacity = 425
+set bat_capacity = 375
 set vbat_max_cell_voltage = 440
 set vbat_min_cell_voltage = 310
 set vbat_warning_cell_voltage = 340
@@ -94,7 +125,8 @@ set gps_rescue_alt_mode = CURRENT_ALT
 set gps_rescue_initial_climb = 2
 set gps_rescue_allow_arming_without_fix = ON
 set pos_hold_without_mag = ON
-set ledstrip_rainbow_freq = 102
+set ledstrip_rainbow_delta = 8
+set ledstrip_rainbow_freq = 136
 set osd_warn_bitmask = 270329
 set osd_cap_alarm = 1900
 set osd_tim1 = 5120
