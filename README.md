@@ -103,7 +103,7 @@ https://github.com/betaflight/betaflight
 Tag corresponding to firmware version.
 
 Betaflight is distributed under the GNU General Public License version 3.
-A copy of the GNU GPL v3 is included in this repository as `LICENSE.txt`.
+A copy of the GNU GPL v3 is included in this repository as `LICENSE`.
 
 ### Bluejay
 
@@ -120,8 +120,8 @@ Corresponding source:
 
 Bluejay repository, tag `v0.19.2`.
 
-Bluejay is distributed under the GNU General Public License version 3.
-A copy of the GNU GPL v3 is included in this repository as `GPL-3.0.txt`.
+Betaflight is distributed under the GNU General Public License version 3.
+A copy of the GNU GPL v3 is included in this repository as `LICENSE`.
 
 ### Copyright and attribution
 
